@@ -5,23 +5,24 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 ## Example
 
 ### John Doe (Example)
-- **GitHub Username:** @johndoe
-- **Location:** San Francisco, CA
-- **Background:** Computer Science student learning web development
-- **Learning Goals:** Master Git workflows and collaborative development
-- **Fun Fact:** I can solve a Rubik's cube in under 2 minutes!
-- **Date Added:** January 15, 2024
+- **GitHub Username:** @VikumPunchihewa
+- **Location:** University of Ruhuna, Matara, Sri Lanka
+- **Background:** 
+- **Learning Goals:** Github for beginners 
+- **Fun Fact:** 
+- **Date Added:** January 28, 2026
 
 ---
 
 <!-- Add your introduction below this line -->
 
 ### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
+- **GitHub Username:** @VikumPunchihewa
+- **Location:** University of Ruhuna, Matara, Sri Lanka
+- **Background:** ADSS
+- **Learning Goals:** Github for beginners
 - **Fun Fact:** 
-- **Date Added:** 
+- **Date Added:** January 28, 2026
+
 
 
